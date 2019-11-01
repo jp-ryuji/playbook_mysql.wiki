@@ -1,4 +1,4 @@
-https://speakerdeck.com/yoshiakiyamasaki/mysqlpahuomansutiyuningutips
+- [MySQLパフォーマンスチューニングTIPS](https://speakerdeck.com/yoshiakiyamasaki/mysqlpahuomansutiyuningutips)
 
 - [なぜ、SQLは重たくなるのか？](https://employment.en-japan.com/engineerhub/entry/2017/06/26/110000)
   - ネステッドループ結合（Nested Loop Join）
